@@ -45,5 +45,4 @@ export default () =>
   </div>
 ```
 
-* Add `_document.js` page
-* Manage the Head in `index.js`
+Run the SEO audit in lighthouse again. We now have a score of 💯!
