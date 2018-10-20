@@ -1,5 +1,7 @@
 This page will describe how to start from a bare Next.js application and turn it into a full PWA.
 
+The goal is to use this document to eventually automate the process.
+
 ## Starting point
 
 We started from the Polymer 3 landing page.
@@ -29,6 +31,41 @@ You're left with the bare minimum:
 ├── favicon.ico
 └── manifest.json
 ```
+
+## Start the ReactJS app with Next.js
+
+### NPM init
+
+Generate the `package.json` file using `npm init`:
+```json
+{
+  "name": "landing-page",
+  "version": "2.0.0",
+  "description": "Request Yo Racks",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/request-yo-racks/landing-page.git"
+  },
+  "keywords": [
+    "bike",
+    "racks",
+    "parking",
+    "ryr"
+  ],
+  "author": "The RYR team",
+  "license": "MIT",
+  "bugs": {
+    "url": "https://github.com/request-yo-racks/landing-page/issues"
+  },
+  "homepage": "https://github.com/request-yo-racks/landing-page#readme"
+}
+```
+
+### Setup Next.js
 
 * Add `_document.js` page
 * Manage the Head in `index.js`
