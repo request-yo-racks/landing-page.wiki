@@ -129,6 +129,6 @@ We end up with the following scores:
 |:-----------:|:-------------------:|:-------------:|:--------------:|:---:|
 |      10     |          12         |       76      |       93       |  56 |
 
+We are going to improve each category to aim for a score greater than 95 in each category.
 
-* Add `_document.js` page
-* Manage the Head in `index.js`
+
