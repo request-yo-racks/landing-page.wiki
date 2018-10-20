@@ -117,5 +117,18 @@ export default () =>
 
 Run `npm run dev`, and go to http://localhost:3000.
 
+### Evaluate
+
+* Open the index page in Google Chrome, open the DevTools, and go to the Audits tab.
+* Check all the checkboxes in the Audits section
+* Run the audits
+
+We end up with the following scores:
+
+| Performance | Progressive Web App | Accessibility | Best Practices | SEO |
+|:-----------:|:-------------------:|:-------------:|:--------------:|:---:|
+|      10     |          12         |       76      |       93       |  56 |
+
+
 * Add `_document.js` page
 * Manage the Head in `index.js`
