@@ -80,6 +80,42 @@ Update the `scripts` section of the `package.json` file with the Next.js command
 "start": "next start"
 ```
 
-###
+#### Prepare the index page
+
+Prepare the static content:
+```
+mkdir -p pages static/images/logos
+cd static/images/logos
+curl -sO https://raw.githubusercontent.com/request-yo-racks/landing-page/master/images/logos/ryr_logo_64x64.png
+```
+
+Create the `./pages/index.js` file with the following content:
+```javascript
+export default () =>
+  <div>
+    <div className="navbar">
+      <img className="logo" src="/static/images/logos/ryr_logo_64x64.png" alt="RYR logo" />
+      <h1>Request Yo Racks</h1>
+    </div>
+    <style jsx>{`
+        h1 {
+            color: #B35C22;
+            display: inline-block;
+            margin-left: 10px;
+
+        }
+
+        .navbar > * {
+            vertical-align: middle;
+        }
+        `}
+    </style>
+  </div>
+```
+
+#### Test the setup
+
+Run `npm run dev`, and go to http://localhost:3000.
+
 * Add `_document.js` page
 * Manage the Head in `index.js`
