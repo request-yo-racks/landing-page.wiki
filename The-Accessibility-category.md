@@ -11,4 +11,38 @@ Again, Next.js [has very good documentation on the subject](https://nextjs.org/d
 Let's create a `./pages/_document.js` file:
 
 ```js
+import Document, { Head, Main, NextScript } from 'next/document'
+
+export default class MyDocument extends Document {
+    static async getInitialProps(ctx) {
+        const initialProps = await Document.getInitialProps(ctx)
+        return { ...initialProps }
+    }
+
+    render() {
+        return (
+            <html lang="en">
+                <Head>
+                    <style>{`
+                    * {
+                        margin: 0;
+                        padding: 0;
+                    }
+                    html, body {
+                        width: 100%;
+                        min-height: 100%;
+                        font-family: Helvetica, sans-serif;
+                    }
+                    `}
+                    </style>
+                </Head>
+                <body className="custom_class">
+                    <Main />
+                    <NextScript />
+                </body>
+            </html>
+        )
+    }
+}
 ```
+We tweaked the code from the documentation a little bit to set our global CSS selectors.
