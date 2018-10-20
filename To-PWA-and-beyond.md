@@ -131,4 +131,6 @@ We end up with the following scores:
 
 We are going to improve each category to aim for a score greater than 95 in each category.
 
+* [[Accessibility|https://github.com/request-yo-racks/landing-page/wiki/The-Accessibility-category]]
+* [[SEO|https://github.com/request-yo-racks/landing-page/wiki/The-SEO-category]]
 
