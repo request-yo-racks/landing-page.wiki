@@ -67,5 +67,19 @@ Generate the `package.json` file using `npm init`:
 
 ### Setup Next.js
 
+#### Install Next.js and React
+
+```bash
+npm install --save next react react-dom
+```
+
+Update the `scripts` section of the `package.json` file with the Next.js commands:
+```json
+"dev": "next",
+"build": "next build",
+"start": "next start"
+```
+
+###
 * Add `_document.js` page
 * Manage the Head in `index.js`
