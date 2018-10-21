@@ -15,8 +15,21 @@ This category is pretty bad ans has a ton of problems:
 
 Issue #8 disappears when we dock the DevTools at the bottom of the screen.
 
+After that there is a lot of work to do!
+
+### From 12 to 77 points
+
+Resources:
+* [Building a Progressive Web App with Next.js - Part I](https://able.bio/drenther/building-a-progressive-web-app-with-nextjs-part-i--00edasw)
+* [Building a Progressive Web App with Next.js - Part II](https://able.bio/drenther/building-a-progressive-web-app-with-nextjs-part-ii--98ojk46#Web_App_Manifest)
+
 Install the following packages:
 ```
 npm i -D webpack-pwa-manifest next-workbox-webpack-plugin
 npm i --save @zeit/next-css express lru-cache
 ```
+
+* Create a component for the [service worker](https://able.bio/drenther/building-a-progressive-web-app-with-nextjs-part-ii--98ojk46#Service_Worker_Registration).
+* Create a `next.config.js` file to enable the Service Worker and handle the manifest.
+* Create a `server.js` file to setup a [custom server](https://nextjs.org/docs#custom-server-and-routing) (also [here](https://able.bio/drenther/building-a-progressive-web-app-with-nextjs-part-ii--98ojk46#Creating_Custom_Server_and_ssr-caching)).
+* Override the [Next.js `<App />` component](https://nextjs.org/docs#custom-app)
