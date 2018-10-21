@@ -131,7 +131,8 @@ We end up with the following scores:
 
 We are going to improve each category to aim for a score greater than 90 in each category.
 
-* [Accessibility](https://github.com/request-yo-racks/landing-page/wiki/The-Accessibility-category)
-* [SEO](https://github.com/request-yo-racks/landing-page/wiki/The-SEO-category)
-* [PWA](https://github.com/request-yo-racks/landing-page/wiki/The-PWA-category)
+1. [Accessibility](https://github.com/request-yo-racks/landing-page/wiki/The-Accessibility-category)
+2. [SEO](https://github.com/request-yo-racks/landing-page/wiki/The-SEO-category)
+3. [Progressive Web App](https://github.com/request-yo-racks/landing-page/wiki/The-PWA-category)
+4. [Performance](https://github.com/request-yo-racks/landing-page/wiki/The-Performance-category)
 
