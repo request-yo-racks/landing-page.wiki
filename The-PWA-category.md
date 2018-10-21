@@ -13,8 +13,10 @@ This category is pretty bad ans has a ton of problems:
 
 ## Fixing the problems
 
-Useful links:
-* [Building a Progressive Web App with Next.js - Part I](https://able.bio/drenther/building-a-progressive-web-app-with-nextjs-part-i--00edasw)
-* [Building a Progressive Web App with Next.js - Part II](https://able.bio/drenther/building-a-progressive-web-app-with-nextjs-part-ii--98ojk46)
+Let's start by linking our `manifest.json` file. Move it to the static folder.
 
-Let's start by linking our `manifest.json` file.
+Install the following packages:
+```
+npm i -D webpack-pwa-manifest
+npm install --save @zeit/next-css
+```
