@@ -13,10 +13,10 @@ This category is pretty bad ans has a ton of problems:
 
 ## Fixing the problems
 
-Let's start by linking our `manifest.json` file. Move it to the static folder.
+Issue #8 disappears when we dock the DevTools at the bottom of the screen.
 
 Install the following packages:
 ```
-npm i -D webpack-pwa-manifest
-npm install --save @zeit/next-css
+npm i -D webpack-pwa-manifest next-workbox-webpack-plugin
+npm i --save @zeit/next-css express lru-cache
 ```
