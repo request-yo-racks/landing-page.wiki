@@ -133,4 +133,5 @@ We are going to improve each category to aim for a score greater than 90 in each
 
 * [Accessibility](https://github.com/request-yo-racks/landing-page/wiki/The-Accessibility-category)
 * [SEO](https://github.com/request-yo-racks/landing-page/wiki/The-SEO-category)
+* [PWA](https://github.com/request-yo-racks/landing-page/wiki/The-PWA-category)
 
