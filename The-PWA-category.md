@@ -33,3 +33,6 @@ npm i --save @zeit/next-css express lru-cache
 * Create a `next.config.js` file to enable the Service Worker and handle the manifest.
 * Create a `server.js` file to setup a [custom server](https://nextjs.org/docs#custom-server-and-routing) (also [here](https://able.bio/drenther/building-a-progressive-web-app-with-nextjs-part-ii--98ojk46#Creating_Custom_Server_and_ssr-caching)).
 * Override the [Next.js `<App />` component](https://nextjs.org/docs#custom-app)
+* [Manage the static resources](https://nextjs.org/docs#static-file-serving-eg-images)
+
+This brings us only to 77 points, but we'll take it as a small win and we'll get back to it later.
