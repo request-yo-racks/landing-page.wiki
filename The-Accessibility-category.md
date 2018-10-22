@@ -48,3 +48,5 @@ export default class MyDocument extends Document {
 We tweaked the code from the documentation a little bit to set our global CSS selectors.
 
 Restart the dev server, run the Accessibility audit in lighthouse again. We now have a score of 💯!
+
+[:arrow_left: To PWA and beyond](https://github.com/request-yo-racks/landing-page/wiki/To-PWA-and-beyond) | [The SEO category  :arrow_right:](https://github.com/request-yo-racks/landing-page/wiki/The-SEO-category)
