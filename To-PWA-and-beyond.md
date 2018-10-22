@@ -131,8 +131,9 @@ We end up with the following scores:
 
 We are going to improve each category to aim for a score greater than 90 in each category.
 
+1. Best Practices is already good. Nothing here.
 1. [Accessibility](https://github.com/request-yo-racks/landing-page/wiki/The-Accessibility-category) 💯 
 2. [SEO](https://github.com/request-yo-racks/landing-page/wiki/The-SEO-category) 💯 
-3. [Progressive Web App](https://github.com/request-yo-racks/landing-page/wiki/The-PWA-category) 🚧 
-4. [Performance](https://github.com/request-yo-racks/landing-page/wiki/The-Performance-category) 🚧 
+3. [Progressive Web App](https://github.com/request-yo-racks/landing-page/wiki/The-PWA-category) 🚧 (_77_)
+4. [Performance](https://github.com/request-yo-racks/landing-page/wiki/The-Performance-category) 🚧 (_97_ after static export)
 
