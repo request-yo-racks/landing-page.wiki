@@ -37,4 +37,4 @@ npm i --save @zeit/next-css express lru-cache
 
 This brings us only to 77 points, but we'll take it as a small win and we'll get back to it later.
 
-[:arrow_left: The SEO category](https://github.com/request-yo-racks/landing-page/wiki/The-SEO-category) | [The Performance category :arrow_right:](https://github.com/request-yo-racks/landing-page/wiki/The-Performance-category)
+[:arrow_left: The SEO category](https://github.com/request-yo-racks/landing-page/wiki/The-SEO-category) | [PWA](https://github.com/request-yo-racks/landing-page/wiki/To-PWA-and-beyond) | [The Performance category :arrow_right:](https://github.com/request-yo-racks/landing-page/wiki/The-Performance-category)
