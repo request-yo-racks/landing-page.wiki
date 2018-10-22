@@ -1,1 +1,1 @@
-Welcome to the landing-page wiki!
+This wiki contains information about conversion of this project from Polymer 3 to ReactJS 16, especially how to [turn it into a Progressive Web Application](https://github.com/request-yo-racks/landing-page/wiki/To-PWA-and-beyond)
