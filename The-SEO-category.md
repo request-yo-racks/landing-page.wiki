@@ -47,4 +47,4 @@ export default () =>
 
 Run the SEO audit in lighthouse again. We now have a score of 💯!
 
-[:arrow_left: The Accessibility category](https://github.com/request-yo-racks/landing-page/wiki/The-Accessibility-category) | [:house: PWA](https://github.com/request-yo-racks/landing-page/wiki/To-PWA-and-beyond) | [The PWA category  ](https://github.com/request-yo-racks/landing-page/wiki/The-PWA-category)
+[:arrow_left: The Accessibility category](https://github.com/request-yo-racks/landing-page/wiki/The-Accessibility-category) | [:house: PWA](https://github.com/request-yo-racks/landing-page/wiki/To-PWA-and-beyond) | [The PWA category :arrow_right:](https://github.com/request-yo-racks/landing-page/wiki/The-PWA-category)
