@@ -5,4 +5,4 @@ Before starting working on the project and accepting contributions, we need to s
 * jest
 * enzyme
 
-The CI tools will be run on CirecleCI.
+The CI tools will be run on CircleCI.
